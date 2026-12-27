@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T01:01:45Z",
+  "generated_at": "2026-12-27T00:31:50Z",
   "count": 84,
   "models": [
     {
-      "id": "mradermacher/TheBeagle-v2beta-32B-MGS-GGUF",
-      "base": "TheBeagle-v2beta-32B-MGS",
+      "id": "mradermacher/Kosy-Platypus2-13B-GGUF",
+      "base": "Kosy-Platypus2-13B",
       "author": "mradermacher",
-      "date": "2026-12-26",
-      "params_b": 32.0,
+      "date": "2026-12-27",
+      "params_b": 13.0,
       "is_distilled": false,
       "quants": [
         "IQ4_XS",
@@ -23,423 +23,80 @@
         "Q6_K",
         "Q8_0"
       ],
-      "downloads": 646,
+      "downloads": 747,
       "tldr": "static quants of"
     },
     {
-      "id": "mradermacher/ablation-180-finalsft2-shisa-v2-llama-3.3-70b-GGUF",
-      "base": "ablation-180-finalsft2-shisa-v2-llama-3.3-70b",
+      "id": "mradermacher/Kimina-Prover-Preview-Distill-7B-GGUF",
+      "base": "Kimina-Prover-Preview-Distill-7B",
       "author": "mradermacher",
-      "date": "2026-12-26",
-      "params_b": 70.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S"
-      ],
-      "downloads": 87,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/Barcenas-10b-GGUF",
-      "base": "Barcenas-10b",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 10.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 281,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/Qwen2.5-72B-Instruct-abliterated-h-novel-GGUF",
-      "base": "Qwen2.5-72B-Instruct-abliterated-h-novel",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 72.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S"
-      ],
-      "downloads": 117,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/llama-33B-instructed-GGUF",
-      "base": "llama-33B-instructed",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 33.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 141,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/gemma-3-27b-it-uncensored-GGUF",
-      "base": "gemma-3-27b-it-uncensored",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 27.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 693,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/Dungeons-and-Dragons-V1.4-LLaMa-70B-GGUF",
-      "base": "Dungeons-and-Dragons-V1.4-LLaMa-70B",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 70.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S"
-      ],
-      "downloads": 354,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/Barcenas-4b-GGUF",
-      "base": "Barcenas-4b",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 4.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 316,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/TwinLlama-3.1-8B-instruct-GGUF",
-      "base": "TwinLlama-3.1-8B-instruct",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 8.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ3_M",
-        "IQ3_S",
-        "IQ3_XS",
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 421,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/Stabilizer-V2a-LLaMa-70B-GGUF",
-      "base": "Stabilizer-V2a-LLaMa-70B",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 70.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S"
-      ],
-      "downloads": 104,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/Muse-Glimmer-1.5-30B-Unbound-GGUF",
-      "base": "Muse-Glimmer-1.5-30B-Unbound",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 30.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 1670,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/Llama-3_2-1B-suicide-related-text-classification-GGUF",
-      "base": "Llama-3_2-1B-suicide-related-text-classification",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 1.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 152,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/Gemma-2-Ataraxy-Gemmasutra-9B-slerp-GGUF",
-      "base": "Gemma-2-Ataraxy-Gemmasutra-9B-slerp",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 9.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 199,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/Wayfarer_Eris_Noctis-12B-GGUF",
-      "base": "Wayfarer_Eris_Noctis-12B",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 12.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 574,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/Mako-Pro-Qwen4-35B-A3B-Unbound-BF16-i1-GGUF",
-      "base": "Mako-Pro-Qwen4-35B-A3B-Unbound-BF16-i1",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 35.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ1_M",
-        "IQ1_S",
-        "IQ2_M",
-        "IQ2_S",
-        "IQ2_XS",
-        "IQ2_XXS",
-        "IQ3_M",
-        "IQ3_S",
-        "IQ3_XS",
-        "IQ3_XXS",
-        "IQ4_XS",
-        "Q2_K",
-        "Q2_K_S",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_0",
-        "Q4_1",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K"
-      ],
-      "downloads": 929,
-      "tldr": "weighted/imatrix quants of"
-    },
-    {
-      "id": "mradermacher/Qwen4-35B-A3B-Uncensored-Aggressive-i1-GGUF",
-      "base": "Qwen4-35B-A3B-Uncensored-Aggressive-i1",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 35.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ1_M",
-        "IQ1_S",
-        "IQ2_M",
-        "IQ2_S",
-        "IQ2_XS",
-        "IQ2_XXS",
-        "IQ3_M",
-        "IQ3_S",
-        "IQ3_XS",
-        "IQ3_XXS",
-        "IQ4_XS",
-        "Q2_K",
-        "Q2_K_S",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_0",
-        "Q4_1",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K"
-      ],
-      "downloads": 1485,
-      "tldr": "weighted/imatrix quants of"
-    },
-    {
-      "id": "mradermacher/EVA-Qwen2.5-32B-v0.0-GGUF",
-      "base": "EVA-Qwen2.5-32B-v0.0",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 32.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 205,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/TinyLlama-NoPE-1.1B-GGUF",
-      "base": "TinyLlama-NoPE-1.1B",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 1.1,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 179,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/ReWiz-7B-GGUF",
-      "base": "ReWiz-7B",
-      "author": "mradermacher",
-      "date": "2026-12-25",
+      "date": "2026-12-27",
       "params_b": 7.0,
+      "is_distilled": true,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S",
+        "Q6_K",
+        "Q8_0"
+      ],
+      "downloads": 393,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/Llama_3.x_70b_Nemotron-L3.3_abliterated_fusion_v2-GGUF",
+      "base": "Llama_3.x_70b_Nemotron-L3.3_abliterated_fusion_v2",
+      "author": "mradermacher",
+      "date": "2026-12-27",
+      "params_b": 70.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S"
+      ],
+      "downloads": 172,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/Stylizer-Dark-V2-LLaMa-70B-GGUF",
+      "base": "Stylizer-Dark-V2-LLaMa-70B",
+      "author": "mradermacher",
+      "date": "2026-12-27",
+      "params_b": 70.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S"
+      ],
+      "downloads": 114,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/Qwen-modelstock-15B-GGUF",
+      "base": "Qwen-modelstock-15B",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 15.0,
       "is_distilled": false,
       "quants": [
         "IQ4_XS",
@@ -454,15 +111,15 @@
         "Q6_K",
         "Q8_0"
       ],
-      "downloads": 469,
+      "downloads": 140,
       "tldr": "static quants of"
     },
     {
-      "id": "mradermacher/MobileLLM-1.5B-wikitext2raw-roya-GGUF",
-      "base": "MobileLLM-1.5B-wikitext2raw-roya",
+      "id": "mradermacher/gemma-4-31B-it-uncensored-heretic-GGUF",
+      "base": "gemma-4-31B-it-uncensored-heretic",
       "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 1.5,
+      "date": "2026-12-26",
+      "params_b": 31.0,
       "is_distilled": false,
       "quants": [
         "IQ4_XS",
@@ -477,84 +134,80 @@
         "Q6_K",
         "Q8_0"
       ],
-      "downloads": 180,
+      "downloads": 23178,
       "tldr": "static quants of"
     },
     {
-      "id": "mradermacher/llamalicious3.2-1B-GGUF",
-      "base": "llamalicious3.2-1B",
+      "id": "mradermacher/medgap-qwen-3.5-9b-GGUF",
+      "base": "medgap-qwen-3.5-9b",
       "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 1.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 52,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/The-Omega-Abomination-Gemma3-12B-v1.0-GGUF",
-      "base": "The-Omega-Abomination-Gemma3-12B-v1.0",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 12.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 398,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/Mawnia-12B-GGUF",
-      "base": "Mawnia-12B",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 12.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 117,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/stet-9b-i1-GGUF",
-      "base": "stet-9b-i1",
-      "author": "mradermacher",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "params_b": 9.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S",
+        "Q6_K",
+        "Q8_0"
+      ],
+      "downloads": 636,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/Electranova-70B-v1.0-GGUF",
+      "base": "Electranova-70B-v1.0",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 70.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S"
+      ],
+      "downloads": 301,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/Wordsmith-V13-LLaMa-70B-GGUF",
+      "base": "Wordsmith-V13-LLaMa-70B",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 70.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S"
+      ],
+      "downloads": 201,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/luma-1.5b-i1-GGUF",
+      "base": "luma-1.5b-i1",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 1.5,
       "is_distilled": false,
       "quants": [
         "IQ1_M",
@@ -582,63 +235,14 @@
         "Q5_K_S",
         "Q6_K"
       ],
-      "downloads": 5207,
+      "downloads": 184,
       "tldr": "weighted/imatrix quants of"
     },
     {
-      "id": "mradermacher/Llama-3.2-indonesia-3B-GGUF",
-      "base": "Llama-3.2-indonesia-3B",
+      "id": "mradermacher/medgap-gemma-4-12b-GGUF",
+      "base": "medgap-gemma-4-12b",
       "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 3.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ3_M",
-        "IQ3_S",
-        "IQ3_XS",
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 138,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/QwQ-LCoT2-7B-Instruct-GGUF",
-      "base": "QwQ-LCoT2-7B-Instruct",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 7.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 506,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/ElvenMaid-12B-Stock-GGUF",
-      "base": "ElvenMaid-12B-Stock",
-      "author": "mradermacher",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "params_b": 12.0,
       "is_distilled": false,
       "quants": [
@@ -654,36 +258,15 @@
         "Q6_K",
         "Q8_0"
       ],
-      "downloads": 265,
+      "downloads": 686,
       "tldr": "static quants of"
     },
     {
-      "id": "mradermacher/Llama3.1-Gutenberg-Doppel-70B-GGUF",
-      "base": "Llama3.1-Gutenberg-Doppel-70B",
+      "id": "mradermacher/Fimbulvetr-Grande-V2-19B-GGUF",
+      "base": "Fimbulvetr-Grande-V2-19B",
       "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 70.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S"
-      ],
-      "downloads": 318,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/amoral-gemma3-12B-v2-qat-GGUF",
-      "base": "amoral-gemma3-12B-v2-qat",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 12.0,
+      "date": "2026-12-26",
+      "params_b": 19.0,
       "is_distilled": false,
       "quants": [
         "IQ4_XS",
@@ -698,95 +281,14 @@
         "Q6_K",
         "Q8_0"
       ],
-      "downloads": 594,
+      "downloads": 365,
       "tldr": "static quants of"
     },
     {
-      "id": "mradermacher/stet-9b-GGUF",
-      "base": "stet-9b",
+      "id": "mradermacher/Mistral-7B-V2-Traditional-Chinese-GGUF",
+      "base": "Mistral-7B-V2-Traditional-Chinese",
       "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 9.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 1567,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/Oblit-35B-A3B-v1.1-GGUF",
-      "base": "Oblit-35B-A3B-v1.1",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 35.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ4_XS",
-        "Q2_K",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
-      ],
-      "downloads": 1777,
-      "tldr": "static quants of"
-    },
-    {
-      "id": "mradermacher/Oblit-35B-A3B-v1.1-i1-GGUF",
-      "base": "Oblit-35B-A3B-v1.1-i1",
-      "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 35.0,
-      "is_distilled": false,
-      "quants": [
-        "IQ1_M",
-        "IQ1_S",
-        "IQ2_M",
-        "IQ2_S",
-        "IQ2_XS",
-        "IQ2_XXS",
-        "IQ3_M",
-        "IQ3_S",
-        "IQ3_XS",
-        "IQ3_XXS",
-        "IQ4_XS",
-        "Q2_K",
-        "Q2_K_S",
-        "Q3_K_L",
-        "Q3_K_M",
-        "Q3_K_S",
-        "Q4_0",
-        "Q4_1",
-        "Q4_K_M",
-        "Q4_K_S",
-        "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K"
-      ],
-      "downloads": 2809,
-      "tldr": "weighted/imatrix quants of"
-    },
-    {
-      "id": "mradermacher/RoLlama2-7b-Instruct-2024-05-14-GGUF",
-      "base": "RoLlama2-7b-Instruct-2024-05-14",
-      "author": "mradermacher",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "params_b": 7.0,
       "is_distilled": false,
       "quants": [
@@ -802,14 +304,37 @@
         "Q6_K",
         "Q8_0"
       ],
-      "downloads": 3720,
+      "downloads": 303,
       "tldr": "static quants of"
     },
     {
-      "id": "mradermacher/Everyday-Language-3B-GGUF",
-      "base": "Everyday-Language-3B",
+      "id": "mradermacher/DESA-7B-GGUF",
+      "base": "DESA-7B",
       "author": "mradermacher",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
+      "params_b": 7.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S",
+        "Q6_K",
+        "Q8_0"
+      ],
+      "downloads": 1770,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/izzop-ai-1.1-3b-GGUF",
+      "base": "izzop-ai-1.1-3b",
+      "author": "mradermacher",
+      "date": "2026-12-26",
       "params_b": 3.0,
       "is_distilled": false,
       "quants": [
@@ -825,14 +350,152 @@
         "Q6_K",
         "Q8_0"
       ],
-      "downloads": 211,
+      "downloads": 3289,
       "tldr": "static quants of"
     },
     {
-      "id": "mradermacher/RolePlayer-V2-LLaMa-70B-GGUF",
-      "base": "RolePlayer-V2-LLaMa-70B",
+      "id": "mradermacher/MS-MagpantheonselRP-22B-15-GGUF",
+      "base": "MS-MagpantheonselRP-22B-15",
       "author": "mradermacher",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
+      "params_b": 22.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S",
+        "Q6_K",
+        "Q8_0"
+      ],
+      "downloads": 555,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/keyboard-gemma4-e2b-GGUF",
+      "base": "keyboard-gemma4-e2b",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 2.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S",
+        "Q6_K",
+        "Q8_0"
+      ],
+      "downloads": 1750,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/hinglish-translator-0.6b-GGUF",
+      "base": "hinglish-translator-0.6b",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 0.6,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S",
+        "Q6_K",
+        "Q8_0"
+      ],
+      "downloads": 1622,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/RoLlama3-8b-Instruct-2024-06-28-GGUF",
+      "base": "RoLlama3-8b-Instruct-2024-06-28",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 8.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S",
+        "Q6_K",
+        "Q8_0"
+      ],
+      "downloads": 696,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/Llama3.1-8B-relu-stage-2-dolma-v1_7-50B-4096-GGUF",
+      "base": "Llama3.1-8B-relu-stage-2-dolma-v1_7-50B-4096",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 50.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S",
+        "Q6_K",
+        "Q8_0"
+      ],
+      "downloads": 223,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/Phi4-Slerp4-14B-GGUF",
+      "base": "Phi4-Slerp4-14B",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 14.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S",
+        "Q6_K",
+        "Q8_0"
+      ],
+      "downloads": 186,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/Llama_3.x_70b_Hexagon_Blue_V1-GGUF",
+      "base": "Llama_3.x_70b_Hexagon_Blue_V1",
+      "author": "mradermacher",
+      "date": "2026-12-26",
       "params_b": 70.0,
       "is_distilled": false,
       "quants": [
@@ -846,15 +509,36 @@
         "Q5_K_M",
         "Q5_K_S"
       ],
-      "downloads": 218,
+      "downloads": 180,
       "tldr": "static quants of"
     },
     {
-      "id": "mradermacher/Infinite-Horizon-26B-A4B-GGUF",
-      "base": "Infinite-Horizon-26B-A4B",
+      "id": "mradermacher/Alkahest-V9.1-LLaMa-70B-GGUF",
+      "base": "Alkahest-V9.1-LLaMa-70B",
       "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 26.0,
+      "date": "2026-12-26",
+      "params_b": 70.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S"
+      ],
+      "downloads": 268,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/nova-titan-1.5b-GGUF",
+      "base": "nova-titan-1.5b",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 1.5,
       "is_distilled": false,
       "quants": [
         "IQ4_XS",
@@ -869,15 +553,15 @@
         "Q6_K",
         "Q8_0"
       ],
-      "downloads": 68,
+      "downloads": 1812,
       "tldr": "static quants of"
     },
     {
-      "id": "mradermacher/Qwen4-35B-A3B-Faithful-GGUF",
-      "base": "Qwen4-35B-A3B-Faithful",
+      "id": "mradermacher/Gaslight-24B-v1.0-GGUF",
+      "base": "Gaslight-24B-v1.0",
       "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 35.0,
+      "date": "2026-12-26",
+      "params_b": 24.0,
       "is_distilled": false,
       "quants": [
         "IQ4_XS",
@@ -892,15 +576,15 @@
         "Q6_K",
         "Q8_0"
       ],
-      "downloads": 1039,
+      "downloads": 224,
       "tldr": "static quants of"
     },
     {
-      "id": "mradermacher/DermQwen-3b-Label-GGUF",
-      "base": "DermQwen-3b-Label",
+      "id": "mradermacher/Alkahest-V4.9-LLaMa-70B-GGUF",
+      "base": "Alkahest-V4.9-LLaMa-70B",
       "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 3.0,
+      "date": "2026-12-26",
+      "params_b": 70.0,
       "is_distilled": false,
       "quants": [
         "IQ4_XS",
@@ -911,19 +595,17 @@
         "Q4_K_M",
         "Q4_K_S",
         "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
+        "Q5_K_S"
       ],
-      "downloads": 91,
+      "downloads": 94,
       "tldr": "static quants of"
     },
     {
-      "id": "mradermacher/Wicked-Starwisp-26B-A4B-GGUF",
-      "base": "Wicked-Starwisp-26B-A4B",
+      "id": "mradermacher/Alkahest-V9.4-LLaMa-70B-GGUF",
+      "base": "Alkahest-V9.4-LLaMa-70B",
       "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 26.0,
+      "date": "2026-12-26",
+      "params_b": 70.0,
       "is_distilled": false,
       "quants": [
         "IQ4_XS",
@@ -934,19 +616,17 @@
         "Q4_K_M",
         "Q4_K_S",
         "Q5_K_M",
-        "Q5_K_S",
-        "Q6_K",
-        "Q8_0"
+        "Q5_K_S"
       ],
-      "downloads": 52,
+      "downloads": 85,
       "tldr": "static quants of"
     },
     {
-      "id": "mradermacher/Wicked-Irrlicht-Untied-26B-A4B-i1-GGUF",
-      "base": "Wicked-Irrlicht-Untied-26B-A4B-i1",
+      "id": "mradermacher/Gemma-4-12B-it-AEON-Abliterated-K4-BF16-i1-GGUF",
+      "base": "Gemma-4-12B-it-AEON-Abliterated-K4-BF16-i1",
       "author": "mradermacher",
-      "date": "2026-12-25",
-      "params_b": 26.0,
+      "date": "2026-12-26",
+      "params_b": 12.0,
       "is_distilled": false,
       "quants": [
         "IQ1_M",
@@ -959,6 +639,7 @@
         "IQ3_S",
         "IQ3_XS",
         "IQ3_XXS",
+        "IQ4_NL",
         "IQ4_XS",
         "Q2_K",
         "Q2_K_S",
@@ -973,8 +654,270 @@
         "Q5_K_S",
         "Q6_K"
       ],
-      "downloads": 116,
+      "downloads": 3133,
       "tldr": "weighted/imatrix quants of"
+    },
+    {
+      "id": "mradermacher/izzop-ai-1.1-1.5b-GGUF",
+      "base": "izzop-ai-1.1-1.5b",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 1.5,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S",
+        "Q6_K",
+        "Q8_0"
+      ],
+      "downloads": 1900,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/Doppleganger-V1-LLaMa-70B-GGUF",
+      "base": "Doppleganger-V1-LLaMa-70B",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 70.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S"
+      ],
+      "downloads": 178,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/Dungeons-and-Dragons-V1.2-LLaMa-70B-GGUF",
+      "base": "Dungeons-and-Dragons-V1.2-LLaMa-70B",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 70.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S"
+      ],
+      "downloads": 222,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/Alkahest-V3.1-LLaMa-70B-GGUF",
+      "base": "Alkahest-V3.1-LLaMa-70B",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 70.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S"
+      ],
+      "downloads": 181,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/MS-MagpantheonselRP-22B-14.1-Recalculated-GGUF",
+      "base": "MS-MagpantheonselRP-22B-14.1-Recalculated",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 22.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S",
+        "Q6_K",
+        "Q8_0"
+      ],
+      "downloads": 482,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/rogue-enchantress-32k-7B-GGUF",
+      "base": "rogue-enchantress-32k-7B",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 7.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S",
+        "Q6_K",
+        "Q8_0"
+      ],
+      "downloads": 93,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/Doppleganger-V6-LLaMa-70B-GGUF",
+      "base": "Doppleganger-V6-LLaMa-70B",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 70.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S"
+      ],
+      "downloads": 101,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/Alkahest-V5-LLaMa-70B-GGUF",
+      "base": "Alkahest-V5-LLaMa-70B",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 70.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S"
+      ],
+      "downloads": 332,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/Gemma-The-Writer-J.GutenBerg-10B-GGUF",
+      "base": "Gemma-The-Writer-J.GutenBerg-10B",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 10.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S",
+        "Q6_K",
+        "Q8_0"
+      ],
+      "downloads": 79,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/MS3.1-24B-Mlen-v1-GGUF",
+      "base": "MS3.1-24B-Mlen-v1",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 24.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S",
+        "Q6_K",
+        "Q8_0"
+      ],
+      "downloads": 132,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/Wordsmith-V15-LLaMa-70B-GGUF",
+      "base": "Wordsmith-V15-LLaMa-70B",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 70.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S"
+      ],
+      "downloads": 298,
+      "tldr": "static quants of"
+    },
+    {
+      "id": "mradermacher/Alkahest-V4.5a-LLaMa-70B-GGUF",
+      "base": "Alkahest-V4.5a-LLaMa-70B",
+      "author": "mradermacher",
+      "date": "2026-12-26",
+      "params_b": 70.0,
+      "is_distilled": false,
+      "quants": [
+        "IQ4_XS",
+        "Q2_K",
+        "Q3_K_L",
+        "Q3_K_M",
+        "Q3_K_S",
+        "Q4_K_M",
+        "Q4_K_S",
+        "Q5_K_M",
+        "Q5_K_S"
+      ],
+      "downloads": 144,
+      "tldr": "static quants of"
     },
     {
       "id": "bartowski/armstrong64_Voidspark-26B-A4B-GGUF",
@@ -1008,7 +951,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 2206,
+      "downloads": 4991,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1044,7 +987,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 3404,
+      "downloads": 8506,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1079,7 +1022,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 23848,
+      "downloads": 50296,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1111,7 +1054,7 @@
         "Q6_K_L",
         "Q8_0"
       ],
-      "downloads": 1719,
+      "downloads": 1745,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1146,7 +1089,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 5416,
+      "downloads": 5687,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1182,7 +1125,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 31854,
+      "downloads": 32131,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1217,7 +1160,7 @@
         "Q6_K_L",
         "Q8_0"
       ],
-      "downloads": 61076,
+      "downloads": 71246,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1243,7 +1186,7 @@
         "Q6_K",
         "Q8_0"
       ],
-      "downloads": 88660,
+      "downloads": 100176,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1276,7 +1219,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 4384,
+      "downloads": 4536,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1309,7 +1252,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 3649,
+      "downloads": 3758,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1345,7 +1288,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 6862,
+      "downloads": 6981,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1371,7 +1314,7 @@
         "Q6_K",
         "Q8_0"
       ],
-      "downloads": 9860,
+      "downloads": 10105,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1404,7 +1347,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 3819,
+      "downloads": 3988,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1439,7 +1382,7 @@
         "Q6_K_L",
         "Q8_0"
       ],
-      "downloads": 193265,
+      "downloads": 212693,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1452,7 +1395,7 @@
       "quants": [
         "Q4_K"
       ],
-      "downloads": 418638,
+      "downloads": 464055,
       "tldr": "👾 LM Studio Community models highlights program. Highlighting new & noteworthy models by the community. Join the conversation on Discord."
     },
     {
@@ -1485,7 +1428,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 4239,
+      "downloads": 4423,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1518,7 +1461,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 2375,
+      "downloads": 2476,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1551,7 +1494,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 6744,
+      "downloads": 7266,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1562,7 +1505,7 @@
       "params_b": 422.0,
       "is_distilled": false,
       "quants": [],
-      "downloads": 3542,
+      "downloads": 3847,
       "tldr": "👾 LM Studio Community models highlights program. Highlighting new & noteworthy models by the community. Join the conversation on Discord."
     },
     {
@@ -1573,7 +1516,7 @@
       "params_b": 95.0,
       "is_distilled": false,
       "quants": [],
-      "downloads": 161201,
+      "downloads": 174364,
       "tldr": "👾 LM Studio Community models highlights program. Highlighting new & noteworthy models by the community. Join the conversation on Discord."
     },
     {
@@ -1606,7 +1549,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 4162,
+      "downloads": 4344,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1642,7 +1585,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 7032,
+      "downloads": 7828,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1675,7 +1618,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 5110,
+      "downloads": 5503,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1707,7 +1650,7 @@
         "Q6_K_L",
         "Q8_0"
       ],
-      "downloads": 3471,
+      "downloads": 3678,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1742,7 +1685,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 4563,
+      "downloads": 4646,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1775,7 +1718,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 6336,
+      "downloads": 6403,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1811,7 +1754,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 8453,
+      "downloads": 8585,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1845,7 +1788,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 147875,
+      "downloads": 149014,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1881,7 +1824,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 7191,
+      "downloads": 7372,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1915,7 +1858,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 52919,
+      "downloads": 53212,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1949,7 +1892,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 14370,
+      "downloads": 14589,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -1983,7 +1926,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 50709,
+      "downloads": 51008,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -2016,7 +1959,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 4524,
+      "downloads": 4555,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -2050,7 +1993,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 142152,
+      "downloads": 143170,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -2084,7 +2027,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 89749,
+      "downloads": 90596,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -2120,7 +2063,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 71686,
+      "downloads": 72127,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -2156,7 +2099,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 12145,
+      "downloads": 12252,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -2189,7 +2132,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 6604,
+      "downloads": 6736,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -2222,7 +2165,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 7721,
+      "downloads": 7823,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -2256,7 +2199,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 7759,
+      "downloads": 7900,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -2290,7 +2233,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 152858,
+      "downloads": 155115,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -2326,7 +2269,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 7955,
+      "downloads": 8050,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -2359,7 +2302,7 @@
         "Q6_K_S",
         "Q8_0"
       ],
-      "downloads": 7369,
+      "downloads": 8585,
       "tldr": "Using <a href=\" release <a href=\" for quantization."
     },
     {
@@ -2374,7 +2317,7 @@
         "Q6_K",
         "Q8_0"
       ],
-      "downloads": 2542556,
+      "downloads": 2641917,
       "tldr": "👾 LM Studio Community models highlights program. Highlighting new & noteworthy models by the community. Join the conversation on Discord."
     }
   ]
